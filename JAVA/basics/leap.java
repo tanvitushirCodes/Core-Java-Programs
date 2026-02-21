@@ -1,0 +1,27 @@
+package basics;
+import java.util.*;
+class leap 
+{
+    public static void main(String[] args)
+    {
+        int year;
+
+        Scanner ob=new Scanner(System.in);
+
+        System.out.println("Enter the year");
+        year=ob.nextInt();
+
+
+        if( (year%100!=0 && year%4==0) || year%400==0)
+        {
+           System.out.println(" It is a leap year");
+        }
+
+        else 
+        {
+            System.out.println("It is not a leap year"); 
+        }
+
+
+    }
+}
